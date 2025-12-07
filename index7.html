@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LG Solar</title>
+    <link rel="stylesheet" href="estiloz7.css">
+</head>
+
+<body>
+    <header class="navegadores">
+        <div class="logo">LG SOLAR mejora el medio ambiente</div>
+
+        <nav>
+            <a href="#">Por qué LG Solar</a>
+            <a href="#">Acerca de</a>
+            <a href="#">Contacto</a>
+        </nav>
+    </header>
+
+    <section class="principal">
+        <div class="content">
+            <h1>Son tiempos<br>de cambio</h1>
+            <p>Genera y almacena tu propia energía. Empieza a ahorrar <br> ya con energía limpia y ecológica.</p>
+
+            <button class="btn">Ver cómo</button>
+        </div>
+    </section>
+
+    <section class="titulo">
+        <h2>¡Obtén hoy un estimado sin compromiso!</h2>
+
+       
+        <form id="miFormulario" class="tabla">
+
+            <div class="tabla1">
+                <div class="tablas">
+                    <label>Nombre *</label>
+                    <input type="text" id="nombre" required>
+                </div>
+
+                <div class="tablas">
+                    <label>Apellido *</label>
+                    <input type="text" id="apellido" required>
+                </div>
+
+                <div class="tablas">
+                    <label>Email *</label>
+                    <input type="email" id="email" required>
+                </div>
+
+                <div class="tablas">
+                    <label>Teléfono *</label>
+                    <input type="tel" id="telefono" required>
+                </div>
+
+                <div class="tablas">
+                    <label>Dirección</label>
+                    <input type="text" id="direccion">
+                </div>
+            </div>
+
+            <div class="opciones">
+                <label><input type="checkbox" id="propietario"> Propietario</label>
+                <label><input type="checkbox" id="empresario"> Empresario</label>
+            </div>
+
+            <div class="btn-row">
+                <button type="submit" class="submit-btn">Enviar</button>
+            </div>
+
+        </form>
+    </section>
+
+   
+    <div id="modalMensaje" class="modal">
+        <div class="modal-content">
+            <span id="cerrarModal" class="cerrar">&times;</span>
+            <h2>Datos enviados</h2>
+            <p id="contenidoModal"></p>
+        </div>
+    </div>
+
+   
+    <script>
+        document.getElementById("miFormulario").addEventListener("submit", function(event) {
+            event.preventDefault();
+
+            let nombre = document.getElementById("nombre").value;
+            let apellido = document.getElementById("apellido").value;
+            let email = document.getElementById("email").value;
+            let telefono = document.getElementById("telefono").value;
+            let direccion = document.getElementById("direccion").value;
+            let propietario = document.getElementById("propietario").checked;
+            let empresario = document.getElementById("empresario").checked;
+
+            let texto = `
+                Nombre: ${nombre}<br>
+                Apellido: ${apellido}<br>
+                Email: ${email}<br>
+                Teléfono: ${telefono}<br>
+                Dirección: ${direccion}<br>
+                Propietario: ${propietario ? "Sí" : "No"}<br>
+                Empresario: ${empresario ? "Sí" : "No"}
+            `;
+
+            document.getElementById("contenidoModal").innerHTML = texto;
+
+           
+            document.getElementById("modalMensaje").style.display = "flex";
+
+           
+            document.getElementById("miFormulario").reset();
+        });
+
+        
+        document.getElementById("cerrarModal").onclick = function() {
+            document.getElementById("modalMensaje").style.display = "none";
+        };
+
+        a
+        window.onclick = function(event) {
+            let modal = document.getElementById("modalMensaje");
+            if (event.target === modal) {
+                modal.style.display = "none";
+            }
+        };
+    </script>
+
+</body>
+</html>

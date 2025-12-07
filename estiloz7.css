@@ -1,0 +1,246 @@
+* {
+    margin: 10;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #fff;
+    color: #333;
+}
+
+.navegadores {
+    width: 100%;
+    padding: 1px 1px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  
+}
+
+.navegadores a {
+    margin-left: 28px;
+    text-decoration: none;
+    color: #333;
+    font-size: 15px;
+     margin-top: -70px; 
+}
+
+.logo {
+    font-weight: bold;
+    font-size: 15px;
+}
+
+.principal {
+    display: flex;
+    height: 60vh;
+    align-items: center;
+    justify-content: space-between;
+    background:url('WhatsApp\ Image\ 2025-12-03\ at\ 10.33.24\ AM.jpeg');
+    background-size: cover;
+    background-position: center;
+    padding: 0px 20px;
+    filter: 8%;
+    margin-bottom: 10px; 
+    
+}
+
+.content {
+    max-width: 100%;
+    padding:0px 10px;
+     margin-top: -180px; 
+}
+
+.content h1 {
+    font-size: 50px;
+    font-weight: normal;
+    margin-bottom: 10px;
+    color: #d8d5d5;
+}
+
+.content p {
+    font-size: 11px;
+    margin-bottom: 10px;
+    color: #e5dddd;
+    font-weight: 100px;
+}
+
+.btn {
+    padding: 5px 20px;
+    background: white;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+    cursor: pointer;
+    transition: 0.3s;
+    color: rgb(214, 136, 34);
+}
+
+.btn:hover {
+    background: #f1f1f1;
+}
+
+
+.hero::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.35);
+}
+
+.hero-content {
+    color: white;
+    z-index: 2;
+    max-width: 100%;
+}
+
+.hero-content h1 {
+    font-size: 55px;
+    margin-bottom: 1px;
+     margin-top: -100px; 
+
+}
+
+.hero-content p {
+    font-size: 7px;
+    margin-bottom: 1px;
+}
+
+.btn {
+    padding: 6px 25px;
+    background: #fff;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+}
+
+
+.titulo {
+    background: #0d2335;
+    color: white;
+padding: 40px 40px;
+   
+  
+}
+
+.titulo h2 {
+    margin-bottom: 20px;
+    font-size: 30px;
+    font-weight: 600;
+}
+
+.titulo form {
+    width: 60%;         
+    max-width: 900px;    
+}
+.tablas {
+    margin: 0;       
+    padding: 0;      
+}
+.tabla .tabla1 {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+   gap: 0; 
+}
+
+.tablas label {
+  
+    margin-bottom: 10px;
+    font-size: 15px;
+      display: block;
+}
+
+.tablas input {
+    width: 100%;
+    padding:  6px 0px;
+    border: 1px solid #999;
+    background: transparent;
+    color: rgb(237, 237, 237);
+    justify-content: right;
+    gap: 0;
+}
+.fila-opciones {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    margin-top: 10px;
+    align-items: start;
+}
+
+.opciones {
+    grid-column: 1;
+    display: flex;
+    gap: 20px;
+    
+}
+
+
+.opciones label {
+    margin-right: 20px;
+    font-size: 15px;
+    display: flex;
+    align-items: center;   
+    padding: 18px 0px;
+}
+.opciones input[type="checkbox"] {
+    appearance: none;      
+    -webkit-appearance: none;
+    width: 16px;          
+    height: 18px;
+    border: 1px solid #fff; 
+    background: transparent; 
+}
+
+.opciones input[type="checkbox"]:checked {
+    background-color: #ccced7; 
+    border-color: #d8d3d1;
+}
+
+.btn-row {
+    grid-column: 5; 
+    text-align: right;
+     align-self: start;   
+    margin-top: -40px; 
+}
+.submit-btn {
+    padding: 9px 40px;
+    background: #c0623d;
+    border: none;
+ color: #d8d5d5;
+    font-size: 16px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.submit-btn:hover {
+    background: #d1855e;
+}
+.modal {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.7);
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-content {
+    background: rgb(144, 160, 189);
+    padding: 25px;
+    width: 300px;
+    border-radius: 10px;
+    text-align: center;
+    color: #000;
+}
+
+.cerrar {
+    float: right;
+    cursor: pointer;
+    font-size: 22px;
+    font-weight: bold;
+}
